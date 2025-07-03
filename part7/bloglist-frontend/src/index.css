@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+:root {
+  --background: var(--color-neutral-900);
+  --foreground: var(--color-neutral-100);
+  --color-link: #88a7ec;
+  --color-link-hover: #a0bcfd;
+  --color-link-visited: #f1c75e;
+  --color-destructive: #981717;
+  --color-destructive-hover: #cc2121;
+  --color-error-background: #480404;
+  --color-loading-background: #1d0448;
+  --color-gray-light: #4f4f4f
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-size: 16px;
+}
+
+input[type=text], input[type=password], textarea {
+  @apply bg-zinc-600 px-4 min-h-10 text-base rounded-sm
+}
+
+textarea {
+  @apply py-3
+}
+
+.success {
+  color: green;
+  background: lightgrey;
+  font-size: 20px;
+  border-style: solid;
+  border-width: 2px;
+  border-color: green;
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.error {
+  color: darkred;
+  background: lightgrey;
+  font-size: 20px;
+  border-style: solid;
+  border-width: 2px;
+  border-color: darkred;
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+a {
+  color: var(--color-link);
+  &:hover {
+    color: var(--color-link-hover);
+  }
+  &:visited {
+    color: var(--color-link-visited);
+  }
+}
+
+button {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 4px 10px;
+  border-radius: 4px;
+  @apply bg-cyan-800 hover:bg-cyan-600 transition disabled:bg-neutral-700 disabled:cursor-not-allowed
+}
+
+.btn-destructive {
+  background-color: var(--color-destructive);
+  color: #ffffff;
+  padding: 3px 10px;
+  &:hover {
+    background-color: var(--color-destructive-hover);
+  }
+}
+
+.error-state {
+  background-color: var(--color-error-background);
+  padding: 5px 15px;
+}
+
+.loading-state {
+  background-color: var(--color-loading-background);
+  padding: 5px 15px;
+}
+
+.bg-gray-light {
+  background-color: var(--color-gray-light);
+}

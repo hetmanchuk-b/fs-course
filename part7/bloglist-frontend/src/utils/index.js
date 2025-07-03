@@ -1,0 +1,1 @@
+export const sortByLikes = (a, b) => b.likes - a.likes
